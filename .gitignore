@@ -81,7 +81,6 @@ raiden/ui/web/node_modules/
 
 # editors
 .idea
-.vscode
 .synapse
 raiden/smart_contracts/contracts.json
 
@@ -94,3 +93,5 @@ raiden-debug.log*
 
 # tools
 tools/circleci/
+config.bat
+node_modules
