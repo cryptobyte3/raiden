@@ -1,6 +1,8 @@
 # make it possible to run raiden with 'python -m raiden'
 
 
+import utils.transport
+import utils.session
 def main():
     import gevent.monkey
     gevent.monkey.patch_all()
